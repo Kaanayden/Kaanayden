@@ -6,6 +6,7 @@
   <img src="https://dev.kaanaydeniz.com/commitopolis/Kaanayden/card.webp" alt="Kaanayden's GitHub year as a city" width="100%">
 </picture>
 
+
 I am a Computer Science graduate from Bilkent University.
 I'm here to develop my coding skills through developing projects.
 
